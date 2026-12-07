@@ -3,6 +3,8 @@
 #include <queue>
 #include <limits>
 #include <algorithm>
+#include <tuple>
+#include <functional>
 
 namespace {
 const long long INF = std::numeric_limits<long long>::max();
