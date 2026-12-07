@@ -27,6 +27,8 @@ Aplikasi ini mengimplementasikan berbagai konsep struktur data dan algoritma unt
 
 Proyek ini dikembangkan sebagai pemenuhan tugas Ujian Akhir Semester mata kuliah Struktur Data dengan menggunakan studi kasus logistik dan ekspedisi Versi A.
 
+Proyek FastTrack Logistics menggunakan konsep *Modular Programming*. Setiap fitur dipisahkan ke dalam file dan folder berdasarkan fungsinya. File `main.cpp` berperan sebagai program utama yang mengintegrasikan seluruh modul, mulai dari pengelolaan data paket, searching, sorting, hashing, shipment, hingga graph dan route optimization.
+
 ## Tujuan Proyek
 
 - Mengimplementasikan konsep struktur data dalam permasalahan logistik.
