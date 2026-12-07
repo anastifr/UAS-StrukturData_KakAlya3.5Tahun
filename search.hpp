@@ -7,7 +7,7 @@
 // Topik: Searching (Linear Search + Binary Search)
 // ============================================================
 
-#include "package.hpp"
+#include "data/package.hpp"
 #include <string>
 #include <vector>
 
