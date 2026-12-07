@@ -1,7 +1,7 @@
 #ifndef HASH_TABLE_HPP
 #define HASH_TABLE_HPP
 
-#include "data/package.hpp"
+#include "../data/package.hpp"
 #include <string>
 #include <vector>
 
