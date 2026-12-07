@@ -155,7 +155,7 @@ Kalau program menampilkan sisi lain dengan total 32, itu **tetap benar**.
 ### Persiapan
 
 ```text
-g++ -std=c++17 -O2 -o fasttrack.exe main.cpp anggota5.cpp graph.cpp
+g++ -std=c++17 -O2 -o fasttrack.exe main.cpp route_optimizer.cpp graph.cpp
 .\fasttrack.exe
 ```
 
@@ -196,8 +196,8 @@ g++ -std=c++17 -O2 -o fasttrack.exe main.cpp anggota5.cpp graph.cpp
 ### Demo 6 — Test otomatis (opsional tapi kuat)
 
 ```text
-g++ -std=c++17 -O2 -o test_anggota5.exe test_anggota5.cpp anggota5.cpp graph.cpp
-.\test_anggota5.exe
+g++ -std=c++17 -O2 -o test_route_optimizer.exe test_route_optimizer.cpp route_optimizer.cpp graph.cpp
+.\test_route_optimizer.exe
 ```
 
 Tunjukkan baris `SEMUA TES LULUS`.
@@ -243,7 +243,7 @@ Estimasi biaya operasional: Rp128.000
 6. BFS **tidak** dipakai untuk jarak berbobot.  
 7. Prim dipilih karena adjacency list + heap, bukan karena Kruskal salah.  
 8. Tunjukkan test lulus, jangan hanya klaim.  
-9. Sebut nama file: `anggota5.cpp`, `graph.cpp`, `main.cpp`.  
+9. Sebut nama file: `route_optimizer.cpp`, `graph.cpp`, `main.cpp`.  
 10. Kalau lupa angka: hafal 4,6,5,11,7,9,11,13,12 dan 32/128000.
 
 ---
@@ -308,7 +308,7 @@ O((V+E) log V).
 O((V+E) log V).
 
 **Q20. Di mana kode algoritma?**  
-`anggota5.cpp`, deklarasi di `anggota5.hpp`, graf di `graph.cpp`.
+`route_optimizer.cpp`, deklarasi di `route_optimizer.hpp`, graf di `graph.cpp`.
 
 **Q21. Boleh ganti bobot soal?**  
 Tidak. Wajib persis 16 sisi sesuai PDF.
@@ -338,8 +338,8 @@ Pakai `Graph` yang sama; jangan buat graf baru.
 | File | Isi |
 |--|--|
 | `graph.hpp` / `graph.cpp` | Kelas Graph + graf resmi |
-| `anggota5.hpp` / `anggota5.cpp` | Dijkstra, ongkir, Prim |
+| `route_optimizer.hpp` / `route_optimizer.cpp` | Dijkstra, ongkir, Prim |
 | `main.cpp` | Menu Bahasa Indonesia |
-| `test_anggota5.cpp` | Test validasi |
+| `test_route_optimizer.cpp` | Test validasi |
 | `docs/anggota-5/PANDUAN_BELAJAR_ANGGOTA_5.md` | Panduan belajar lengkap |
 | `docs/anggota-5/RINGKASAN_PRESENTASI_ANGGOTA_5.md` | Dokumen ini |

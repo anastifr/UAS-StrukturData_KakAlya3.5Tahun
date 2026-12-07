@@ -1,5 +1,5 @@
 // Uji validasi anggota 5: Dijkstra, ongkir, MST.
-// Jalankan: g++ -std=c++17 -O2 -o test_anggota5 test_anggota5.cpp anggota5.cpp graph.cpp
+// Jalankan: g++ -std=c++17 -O2 -o test_route_optimizer test_route_optimizer.cpp route_optimizer.cpp graph.cpp
 #include <iostream>
 #include <set>
 #include <map>
@@ -7,7 +7,7 @@
 #include <algorithm>
 #include <string>
 #include "graph.hpp"
-#include "anggota5.hpp"
+#include "route_optimizer.hpp"
 
 using namespace std;
 
