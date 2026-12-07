@@ -34,9 +34,9 @@ Paket data_paket[20] = {{101, "Elektronik", "Laptop Kerja 14 Inch", 45000},
 const vector<vector<pair<int, int>>> GRAF_CABANG = {
     {{1, 4}, {2, 6}, {3, 5}},         {{0, 4}, {4, 7}, {5, 3}},
     {{0, 6}, {3, 2}, {6, 8}},         {{0, 5}, {2, 2}, {5, 6}, {6, 4}},
-    {{1, 7}, {7, 5}, {8, 9}, {9, 7}}, {{1, 3}, {3, 6}, {7, 4}, {9, 10}},
+    {{1, 7}, {7, 5}, {8, 9}},         {{1, 3}, {3, 6}, {7, 4}, {9, 10}},
     {{2, 8}, {3, 4}, {9, 3}},         {{4, 5}, {5, 4}, {8, 2}},
-    {{4, 9}, {7, 2}, {9, 6}},         {{4, 7}, {5, 10}, {6, 3}, {8, 6}}};
+    {{4, 9}, {7, 2}, {9, 6}},         {{5, 10}, {6, 3}, {8, 6}}};
 
 int cariIndeks(int idPaket)
 {
@@ -178,32 +178,6 @@ void depthFirstSearch(int startNode)
 	cout << "\n";
 }
 
-int main()
-{
-	cout << "=== SIMULASI MODUL ANGGOTA 4 (FASTTRACK LOGISTICS) ===\n\n";
 
-	cout << "[1] Menambah paket ke manifest:\n";
-	addToManifest(data_paket[0].id, data_paket[0].nama_barang,
-	              data_paket[0].kategori, data_paket[0].biaya); // 101
-	addToManifest(data_paket[5].id, data_paket[5].nama_barang,
-	              data_paket[5].kategori, data_paket[5].biaya); // 106
-	addToManifest(data_paket[15].id, data_paket[15].nama_barang,
-	              data_paket[15].kategori, data_paket[15].biaya); // 116
-	// uji barang duplikat
-	addToManifest(data_paket[0].id, data_paket[0].nama_barang,
-	              data_paket[0].kategori, data_paket[0].biaya);
 
-	cout << "\n[2] Menghapus paket dari manifest:\n";
-	removeFromManifest(106);
-	removeFromManifest(999); // uji barang tidak ada
-
-	cout << "\n[3] Memproses pengiriman:\n";
-	processShipment(7);
-	processShipment(7); // uji saat manifest sudah kosong
-
-	cout << "\n[4] Simulasi Graph Traversal (Mulai dari Titik 0):\n";
-	breadthFirstSearch(0);
-	depthFirstSearch(0);
-
-	return 0;
-}
+	
