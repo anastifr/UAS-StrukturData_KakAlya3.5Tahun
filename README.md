@@ -17,7 +17,7 @@
 ---
 ## Video Presentasi
 
-Link YouTube: [Masukkan tautan video presentasi di sini]
+Link YouTube: https://youtu.be/l69Pd6pnKr4
 
 ## Deskripsi Proyek
 
